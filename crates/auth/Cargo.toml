@@ -14,7 +14,7 @@ redis = ["dep:redis"]
 
 [dependencies]
 # JWT validation
-jsonwebtoken = "9"
+jsonwebtoken = "10"
 
 # HTTP client for JWKS endpoint
 reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
